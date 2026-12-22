@@ -1,0 +1,22 @@
+trainer,q,sampler,epoch_budget,seed,first_nonzero_epoch,collapse_epoch,n_nonzero_epochs,max_train_pseudo_dice,final_val_dice,outcome
+nnUNetTrainerTsallisBal_q03_200,0.3,balanced,200,unseeded,1,,199,0.7105,0.1614,sustained
+nnUNetTrainerTsallisBal_q03,0.3,balanced,1000,unseeded,0,,1000,0.7615,0.3463,sustained
+nnUNetTrainerTsallisBal_q05_200,0.5,balanced,200,unseeded,30,,170,0.7204,0.1221,sustained
+nnUNetTrainerTsallisBal_q07_200,0.7,balanced,200,unseeded,0,,200,0.7245,0.1547,sustained
+nnUNetTrainerTsallis_q03_200_s301,0.3,stock,200,301,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q03_200_s302,0.3,stock,200,302,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q03_200_s303,0.3,stock,200,303,0,3,3,0.1221,0.0,escaped-then-collapsed
+nnUNetTrainerTsallis_q03,0.3,stock,1000,unseeded,4,95,91,0.5302,0.0,escaped-then-collapsed
+nnUNetTrainerTsallis_q05_200_s201,0.5,stock,200,201,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q05_200_s202,0.5,stock,200,202,2,,196,0.6982,0.2384,sustained
+nnUNetTrainerTsallis_q05_200_s203,0.5,stock,200,203,2,67,65,0.4485,0.0,escaped-then-collapsed
+nnUNetTrainerTsallis_q05,0.5,stock,1000,unseeded,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q07_200_s101,0.7,stock,200,101,3,123,120,0.5666,0.0,escaped-then-collapsed
+nnUNetTrainerTsallis_q07_200_s102,0.7,stock,200,102,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q07_200_s103,0.7,stock,200,103,4,94,90,0.5256,0.0,escaped-then-collapsed
+nnUNetTrainerTsallis_q07_200_s104,0.7,stock,200,104,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q07_200_s105,0.7,stock,200,105,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q07,0.7,stock,1000,unseeded,,,0,0.0,0.0,never escaped
+nnUNetTrainerTsallis_q10,1.0,stock,1000,unseeded,1,,999,0.743,0.4756,sustained
+nnUNetTrainerTsallis_q15,1.5,stock,1000,unseeded,5,,993,0.7653,0.5112,sustained
+nnUNetTrainer,Dice+CE,stock,1000,unseeded,1,,998,0.7343,0.4492,sustained

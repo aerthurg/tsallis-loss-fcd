@@ -1,0 +1,4 @@
+stratum,n,detected,detection_rate,det_ci_lo,det_ci_hi,median_dice,dice_ci_lo,dice_ci_hi,exact_zero_dsc
+suspicion,78,56,0.7179,0.6154,0.8205,0.4606,0.3022,0.6001,22
+none,5,2,0.4,0.0,0.8,0.0,0.0,0.6656,3
+other,2,0,0.0,0.0,0.0,0.0,0.0,0.0,2

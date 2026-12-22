@@ -1,0 +1,19 @@
+# Tool settings only. The study is run through ./reproduce.sh; this is not an installable package.
+
+[tool.pytest.ini_options]
+testpaths = ["pipeline/tests"]
+addopts = "-q -rs -p no:cacheprovider"
+filterwarnings = ["ignore:Converting a tensor with requires_grad=True:UserWarning"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["_archive", "_to_delete", "notes", "paper", "protocol", "nnunet", "data"]
+
+[tool.ruff.lint]
+# Errors and unused code, not layout: the scripts keep the compact style they were run in.
+select = ["F", "E9", "W"]
+
+[tool.ruff.lint.per-file-ignores]
+# Stages 1 and 2 are kept exactly as they ran (docs/provenance/source_trainers.md5).
+"pipeline/1_data/*" = ["F401"]
+"pipeline/2_training/*" = ["F401"]

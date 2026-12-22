@@ -1,0 +1,117 @@
+case_id,ID,group,subtype,scanner,fl_slice_mm,fl_is3D,t1_shape,fl_shape,mask_rel,protocol_matched,pathology,op_memo,op_side,op_type,ILAE_Year1,ILAE_Year2,sex,cavity_mm3
+IDEAS_C4001,4001,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4002,4002,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4003,4003,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4004,4004,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4005,4005,hc,HC,DISCOVERY MR750,1.0,True,"(256, 204, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4006,4006,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4007,4007,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4008,4008,hc,HC,SIGNA HDx,5.0,False,"(256, 160, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4009,4009,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4011,4011,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4012,4012,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4013,4013,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4015,4015,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 204, 256)",,True,,,,,,,,
+IDEAS_C4016,4016,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4018,4018,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4019,4019,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4020,4020,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4021,4021,hc,HC,SIGNA HDx,5.0,False,"(256, 124, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4023,4023,hc,HC,DISCOVERY MR750,1.0,True,"(256, 212, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4024,4024,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4025,4025,hc,HC,DISCOVERY MR750,1.0,True,"(256, 226, 256)","(256, 198, 256)",,True,,,,,,,,
+IDEAS_C4026,4026,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4027,4027,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4028,4028,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4029,4029,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4030,4030,hc,HC,DISCOVERY MR750,1.0,True,"(256, 222, 256)","(256, 194, 256)",,True,,,,,,,,
+IDEAS_C4031,4031,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4034,4034,hc,HC,DISCOVERY MR750,1.0,True,"(256, 232, 256)","(256, 216, 256)",,True,,,,,,,,
+IDEAS_C4035,4035,hc,HC,DISCOVERY MR750,1.0,True,"(256, 208, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4037,4037,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4038,4038,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 204, 256)",,True,,,,,,,,
+IDEAS_C4039,4039,hc,HC,SIGNA HDx,5.0,False,"(256, 158, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4040,4040,hc,HC,SIGNA HDx,5.0,False,"(256, 196, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4041,4041,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4042,4042,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(220, 256, 256)",,True,,,,,,,,
+IDEAS_C4043,4043,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4045,4045,hc,HC,DISCOVERY MR750,1.0,True,"(256, 240, 256)","(256, 216, 256)",,True,,,,,,,,
+IDEAS_C4046,4046,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4047,4047,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4048,4048,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4049,4049,hc,HC,SIGNA HDx,5.0,False,"(256, 196, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4051,4051,hc,HC,DISCOVERY MR750,1.0,True,"(256, 228, 256)","(256, 200, 256)",,True,,,,,,,,
+IDEAS_C4052,4052,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4053,4053,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4054,4054,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4055,4055,hc,HC,DISCOVERY MR750,1.0,True,"(256, 230, 256)","(256, 210, 256)",,True,,,,,,,,
+IDEAS_C4057,4057,hc,HC,DISCOVERY MR750,1.0,True,"(256, 236, 256)","(256, 208, 256)",,True,,,,,,,,
+IDEAS_C4058,4058,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4059,4059,hc,HC,DISCOVERY MR750,1.0,True,"(256, 238, 256)","(256, 208, 256)",,True,,,,,,,,
+IDEAS_C4061,4061,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4062,4062,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 192, 256)",,True,,,,,,,,
+IDEAS_C4063,4063,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4064,4064,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4065,4065,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4066,4066,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4067,4067,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4068,4068,hc,HC,SIGNA HDx,5.0,False,"(256, 160, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4069,4069,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4070,4070,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4073,4073,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 208, 256)",,True,,,,,,,,
+IDEAS_C4074,4074,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4077,4077,hc,HC,DISCOVERY MR750,1.0,True,"(256, 222, 256)","(256, 210, 256)",,True,,,,,,,,
+IDEAS_C4078,4078,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4079,4079,hc,HC,DISCOVERY MR750,1.0,True,"(256, 226, 256)","(256, 196, 256)",,True,,,,,,,,
+IDEAS_C4080,4080,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4081,4081,hc,HC,SIGNA HDx,5.0,False,"(256, 196, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4082,4082,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 196, 256)",,True,,,,,,,,
+IDEAS_C4083,4083,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4084,4084,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4085,4085,hc,HC,DISCOVERY MR750,1.0,True,"(256, 232, 256)","(256, 208, 256)",,True,,,,,,,,
+IDEAS_C4087,4087,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4088,4088,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4089,4089,hc,HC,DISCOVERY MR750,1.0,True,"(256, 212, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4090,4090,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4091,4091,hc,HC,DISCOVERY MR750,1.0,True,"(256, 208, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4092,4092,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4093,4093,hc,HC,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",,False,,,,,,,,
+IDEAS_C4095,4095,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4096,4096,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4097,4097,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4098,4098,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4099,4099,hc,HC,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_C4100,4100,hc,HC,DISCOVERY MR750,1.0,True,"(256, 216, 256)","(256, 220, 256)",,True,,,,,,,,
+IDEAS_P100,100,fcd2,IIb,SIGNA HDx,3.5,False,"(256, 170, 256)","(256, 256, 32)",masks/100/100_MaskInRawData.nii.gz,False,FCD,type IIB,R,P Lesx,3,3,M,52003.037109375
+IDEAS_P103,103,fcd2,IIa,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(172, 256, 256)",masks/103/103_MaskInRawData.nii.gz,True,FCD,type IIA,L,F Lx,,,M,60612.0
+IDEAS_P110,110,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 160, 256)","(256, 256, 32)",masks/110/110_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,1,1,M,100609.716796875
+IDEAS_P116,116,fcd2,IIb,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(164, 256, 256)",masks/116/116_MaskInRawData.nii.gz,True,FCD,type IIB,L,P Lesx,1,1,M,17103.0
+IDEAS_P128,128,fcd2,IIa,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/128/128_MaskInRawData.nii.gz,False,FCD,type IIA,R,P Lx,4,4,F,12005.223538935184
+IDEAS_P138,138,fcd2,IIa,SIGNA HDx,5.0,False,"(256, 156, 256)","(256, 256, 32)",masks/138/138_MaskInRawData.nii.gz,False,FCD,type IIA,L,O Lx,1,4,M,71774.72545337677
+IDEAS_P166,166,fcd2,IIb,SIGNA HDx,3.5,False,"(256, 170, 256)","(256, 256, 32)",masks/166/166_MaskInRawData.nii.gz,False,FCD,type IIB (TSs cannot be excluded on evaluation of single cortical lesion),R,P Lx,1,1,F,42540.605964660645
+IDEAS_P172,172,fcd2,IIb,DISCOVERY MR750,2.0,False,"(256, 256, 96)","(256, 116, 256)",masks/172/172_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,1,1,F,42919.453125
+IDEAS_P178,178,fcd2,IIb,SIGNA HDx,3.0,False,"(256, 170, 256)","(256, 256, 32)",masks/178/178_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,1,1,M,18111.005859375
+IDEAS_P187,187,fcd2,IIb,SIGNA HDx,3.0,False,"(256, 196, 256)","(256, 256, 32)",masks/187/187_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,1,1,F,40370.78572845459
+IDEAS_P204,204,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/204/204_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,1,1,F,43493.33493208885
+IDEAS_P209,209,fcd2,IIb,SIGNA EXCITE,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/209/209_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,1,1,M,32756.396308779716
+IDEAS_P214,214,fcd2,IIb,SIGNA EXCITE,5.0,False,"(256, 170, 256)","(256, 256, 30)",masks/214/214_MaskInRawData.nii.gz,False,FCD,type IIB,R,T Lesx,2,2,M,6291.9051232934
+IDEAS_P216,216,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/216/216_MaskInRawData.nii.gz,False,FCD,type IIB,L,P Lesx,3,1,F,27048.608917355537
+IDEAS_P223,223,fcd2,IIb,SIGNA EXCITE,5.0,False,"(256, 170, 256)","(256, 256, 30)",masks/223/223_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,3,1,M,19834.52226305008
+IDEAS_P226,226,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/226/226_MaskInRawData.nii.gz,False,FCD,type IIB,R,P Lx,,,F,9504.462796926498
+IDEAS_P248,248,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/248/248_MaskInRawData.nii.gz,False,FCD,type IIB,R,P Lesx,3,1,M,22154.150390625
+IDEAS_P254,254,fcd2,IIa,SIGNA HDx,3.5,False,"(256, 160, 256)","(256, 256, 32)",masks/254/254_MaskInRawData.nii.gz,False,FCD,type IIA (MT-Feb18-unusual path; skip lesions that look FCD IIa & pachygria),R,O Lesx,4,4,F,99874.951171875
+IDEAS_P280,280,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/280/280_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,1,1,F,19921.81640625
+IDEAS_P285,285,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 170, 256)","(256, 256, 32)",masks/285/285_MaskInRawData.nii.gz,False,FCD,type IIB,R,T Lx,1,1,F,37119.704449653625
+IDEAS_P291,291,fcd2,IIa,SIGNA HDx,5.0,False,"(256, 160, 256)","(256, 256, 32)",masks/291/291_MaskInRawData.nii.gz,False,FCD,type IIA,L,F Lx,1,1,F,79750.91907978058
+IDEAS_P30,30,fcd2,IIb,SIGNA HDx,3.5,False,"(256, 170, 256)","(256, 256, 32)",masks/30/30_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,2,2,F,46413.984375
+IDEAS_P304,304,fcd2,IIb,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 220, 256)",masks/304/304_MaskInRawData.nii.gz,True,FCD,type IIB,L,F Lesx,2,1,F,24816.6639816761
+IDEAS_P313,313,fcd2,IIa,SIGNA HDx,3.0,False,"(256, 166, 256)","(256, 256, 32)",masks/313/313_MaskInRawData.nii.gz,False,FCD,type IIA,R,P Lx,1,1,F,14748.73840713501
+IDEAS_P338,338,fcd2,IIb,SIGNA HDx,3.5,False,"(256, 170, 256)","(256, 256, 32)",masks/338/338_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,3,3,M,54040.078125
+IDEAS_P34,34,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 118, 256)","(256, 256, 30)",masks/34/34_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,1,1,F,26052.898700237274
+IDEAS_P345,345,fcd2,IIb,SIGNA HDx,3.0,False,"(256, 182, 256)","(256, 256, 32)",masks/345/345_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,2,3,F,117922.28075408936
+IDEAS_P383,383,fcd2,II-unspec,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(164, 256, 256)",masks/383/383_MaskInRawData.nii.gz,True,FCD,type II,R,F Lx,1,1,M,15876.0
+IDEAS_P384,384,fcd2,IIb,SIGNA HDx,5.0,False,"(256, 120, 256)","(256, 256, 32)",masks/384/384_MaskInRawData.nii.gz,False,FCD,type IIB,L,F Lx,4,1,M,27920.21484375
+IDEAS_P411,411,fcd2,IIb,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(256, 208, 256)",masks/411/411_MaskInRawData.nii.gz,True,FCD,type IIB,L,F Lx,2,,F,13554.764162063599
+IDEAS_P435,435,fcd2,IIa,SIGNA EXCITE,5.0,False,"(256, 170, 256)","(256, 256, 30)",masks/435/435_MaskInRawData.nii.gz,False,FCD,type IIA & inclusion bodies,R,F Lx,4,4,M,30217.586984694004
+IDEAS_P83,83,fcd2,IIb,DISCOVERY MR750,1.0,True,"(256, 220, 256)","(164, 256, 256)",masks/83/83_MaskInRawData.nii.gz,True,FCD,type IIB,R,F Lesx,3,4,M,20417.725768446922
+IDEAS_P86,86,fcd2,IIb,DISCOVERY MR750,2.0,False,"(256, 196, 256)","(256, 98, 256)",masks/86/86_MaskInRawData.nii.gz,False,FCD,type IIB,R,F Lx,1,,M,29825.013298749924

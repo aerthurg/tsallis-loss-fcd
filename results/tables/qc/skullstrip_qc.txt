@@ -1,0 +1,6 @@
+volumes: 286
+dataset
+Dataset501_BonnFCD    170
+Dataset502_IDEAS      116
+brain_frac 0.0705-0.1852 | retention n=118 min 0.9241 mean 0.9943
+SKULLSTRIP_QC=PASS

@@ -1,0 +1,116 @@
+[2026-12-07T23:45:23Z] TIER 1 DRIVER ARMED; waiting for 'PHASE 2 COMPLETE' in the post hoc driver log
+[2026-12-11T17:12:05Z] TIER 1 DRIVER ARMED; waiting for 'PHASE 2 COMPLETE' in the post hoc driver log
+[2026-12-11T17:12:05Z] baseline 5-fold complete; starting Tier 1 remediation runs
+[2026-12-11T17:12:05Z] START nnUNetTrainer_200epochs fold 0
+[2026-12-11T20:20:04Z] END nnUNetTrainer_200epochs fold 0  rc=0  11277s  validation=34/34
+{
+  "trainer": "nnUNetTrainer_200epochs",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainer_200epochs__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 198,
+  "max_pseudo_dice": 0.7099,
+  "first_nonzero_epoch": 2,
+  "last_nonzero_epoch": 199,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.25091362834938796,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}
+ESCAPE=yes
+[2026-12-11T20:20:04Z] START nnUNetTrainerBal_200epochs fold 0
+[2026-12-11T23:27:15Z] END nnUNetTrainerBal_200epochs fold 0  rc=0  11229s  validation=34/34
+{
+  "trainer": "nnUNetTrainerBal_200epochs",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 199,
+  "max_pseudo_dice": 0.746,
+  "first_nonzero_epoch": 1,
+  "last_nonzero_epoch": 199,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.20937416241451595,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}
+ESCAPE=yes
+[2026-12-11T23:27:16Z] TIER 1 STAGE A COMPLETE (matched-budget baselines, fold 0)
+[2026-12-11T23:27:16Z] START nnUNetTrainerTsallis_q07_200 fold 1
+[2026-12-12T02:44:55Z] END nnUNetTrainerTsallis_q07_200 fold 1  rc=0  11857s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200",
+  "fold": 1,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200__nnUNetPlans__3d_fullres/fold_1",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-12T02:44:55Z] START nnUNetTrainerTsallis_q05_200 fold 1
+[2026-12-12T06:03:05Z] END nnUNetTrainerTsallis_q05_200 fold 1  rc=0  11887s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q05_200",
+  "fold": 1,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q05_200__nnUNetPlans__3d_fullres/fold_1",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-12T06:03:05Z] START nnUNetTrainerTsallis_q03_200 fold 1
+[2026-12-12T09:20:54Z] END nnUNetTrainerTsallis_q03_200 fold 1  rc=0  11866s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q03_200",
+  "fold": 1,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q03_200__nnUNetPlans__3d_fullres/fold_1",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 3,
+  "max_pseudo_dice": 0.4741,
+  "first_nonzero_epoch": 62,
+  "last_nonzero_epoch": 64,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 65,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-12T09:20:54Z] TIER 1 STAGE B COMPLETE (fold-1 collapse replication)
+[2026-12-12T09:20:54Z] TIER 1 COMPLETE - all five remediation runs done; IDEAS external validation is next

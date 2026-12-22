@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code or the trained models, please cite the article below."
+title: "Code and results for: nnU-Net detects focal cortical dysplasia type II with high specificity but limited sensitivity in internal and external validation"
+type: software
+license: MIT
+repository-code: "https://github.com/aerthurg/tsallis-loss-fcd"
+authors:
+  - family-names: "Gonsales da Silva"
+    given-names: "Arthur"
+    affiliation: "Universidade Estadual de Campinas"
+  - family-names: "Alvim"
+    given-names: "Marina Koutsodontis Machado"
+    affiliation: "Universidade Estadual de Campinas"
+  - family-names: "Pimentel-Silva"
+    given-names: "Luciana Ramalho"
+    affiliation: "Universidade Estadual de Campinas"
+  - family-names: "Casseb"
+    given-names: "Raphael Fernandes"
+    affiliation: "Universidade Estadual de Campinas"
+  - family-names: "de Campos"
+    given-names: "Brunno Machado"
+    affiliation: "Universidade Estadual de Campinas"
+  - family-names: "Gomes"
+    given-names: "Bruno Duarte"
+    affiliation: "Universidade Federal do Pará"
+  - family-names: "Cendes"
+    given-names: "Fernando"
+    affiliation: "Universidade Estadual de Campinas"
+keywords:
+  - focal cortical dysplasia
+  - MRI
+  - nnU-Net
+  - external validation
+  - Tsallis entropy
+preferred-citation:
+  type: article
+  title: "nnU-Net detects focal cortical dysplasia type II with high specificity but limited sensitivity in internal and external validation"
+  authors:
+    - family-names: "Gonsales da Silva"
+      given-names: "Arthur"
+    - family-names: "Alvim"
+      given-names: "Marina Koutsodontis Machado"
+    - family-names: "Pimentel-Silva"
+      given-names: "Luciana Ramalho"
+    - family-names: "Casseb"
+      given-names: "Raphael Fernandes"
+    - family-names: "de Campos"
+      given-names: "Brunno Machado"
+    - family-names: "Gomes"
+      given-names: "Bruno Duarte"
+    - family-names: "Cendes"
+      given-names: "Fernando"
+  year: 2026
+  notes: "Submitted to Scientific Reports. Update with journal, volume and DOI on publication."

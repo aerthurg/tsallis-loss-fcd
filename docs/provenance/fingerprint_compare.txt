@@ -1,0 +1,18 @@
+field                                          max abs diff   max rel diff
+spacings                                                  0              0
+shapes_after_crop                                         0              0
+median_relative_size_after_cropping                       0              0
+ch0.mean                                          0.0644658    0.000202919
+ch0.std                                           0.0668261    0.000582647
+ch0.median                                        0.0452881     0.00015004
+ch0.percentile_00_5                               0.0714111    0.000610762
+ch0.percentile_99_5                                0.481995    0.000539116
+ch1.mean                                          0.0102638    7.55776e-05
+ch1.std                                           0.0228298    0.000391599
+ch1.median                                       0.00115967    9.56858e-06
+ch1.percentile_00_5                              0.00260162    5.74654e-05
+ch1.percentile_99_5                                0.085144    0.000226091
+
+worst relative difference across all compared fields: 6.108e-04
+VERDICT: rebuild differs measurably; report this figure in Methods as a
+         declared deviation. The frozen plan is reused regardless.

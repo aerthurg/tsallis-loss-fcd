@@ -1,0 +1,19 @@
+{
+  "trainer": "nnUNetTrainer",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 1000,
+  "n_nonzero_epochs": 998,
+  "max_pseudo_dice": 0.7343,
+  "first_nonzero_epoch": 1,
+  "last_nonzero_epoch": 999,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.4492328518808484,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Post-processing is LOCKED on Dataset501 and applied identically to Dataset502. nnU-Net's automatic largest-component selection is DISABLED so it cannot mask false-positive differences between loss arms.",
+  "nnunet_automatic_postprocessing": false,
+  "keep_largest_component": false,
+  "min_predicted_cluster_mm3": 0.0,
+  "connectivity": 26,
+  "binarisation_threshold": 0.5,
+  "min_cavity_component_mm3": 100.0,
+  "brain_shift_tolerance_mm": 5.0,
+  "locked_on": "Dataset501_BonnFCD",
+  "applies_to": [
+    "Dataset501_BonnFCD",
+    "Dataset502_IDEAS"
+  ]
+}

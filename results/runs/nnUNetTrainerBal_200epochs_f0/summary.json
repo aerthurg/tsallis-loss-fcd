@@ -1,0 +1,570 @@
+{
+    "foreground_mean": {
+        "Dice": 0.20937416241451595,
+        "FN": 1396.9117647058824,
+        "FP": 1917.0,
+        "IoU": 0.14980538857880143,
+        "TN": 18431999.67647059,
+        "TP": 1505.235294117647,
+        "n_pred": 3422.235294117647,
+        "n_ref": 2902.1470588235293
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.20937416241451595,
+            "FN": 1396.9117647058824,
+            "FP": 1917.0,
+            "IoU": 0.14980538857880143,
+            "TN": 18431999.67647059,
+            "TP": 1505.235294117647,
+            "n_pred": 3422.235294117647,
+            "n_ref": 2902.1470588235293
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 193,
+                    "FP": 2856,
+                    "IoU": 0.0,
+                    "TN": 10482711,
+                    "TP": 0,
+                    "n_pred": 2856,
+                    "n_ref": 193
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00006.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00006.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6502336853037909,
+                    "FN": 13271,
+                    "FP": 6935,
+                    "IoU": 0.48173797065763824,
+                    "TN": 21260212,
+                    "TP": 18782,
+                    "n_pred": 25717,
+                    "n_ref": 32053
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00010.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00010.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 5,
+                    "IoU": 0.0,
+                    "TN": 21299195,
+                    "TP": 0,
+                    "n_pred": 5,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00011.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00011.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00019.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00019.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.526046986721144,
+                    "FN": 61,
+                    "FP": 1795,
+                    "IoU": 0.3568953568953569,
+                    "TN": 21296314,
+                    "TP": 1030,
+                    "n_pred": 2825,
+                    "n_ref": 1091
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00024.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00024.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.09959657085224408,
+                    "FN": 2959,
+                    "FP": 4183,
+                    "IoU": 0.05240811994162133,
+                    "TN": 10478223,
+                    "TP": 395,
+                    "n_pred": 4578,
+                    "n_ref": 3354
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00027.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00027.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00028.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00028.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 223,
+                    "IoU": 0.0,
+                    "TN": 21298977,
+                    "TP": 0,
+                    "n_pred": 223,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00029.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00029.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.19754010695187166,
+                    "FN": 433,
+                    "FP": 14573,
+                    "IoU": 0.1095947309084436,
+                    "TN": 10468907,
+                    "TP": 1847,
+                    "n_pred": 16420,
+                    "n_ref": 2280
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00032.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00032.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00037.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00037.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 35,
+                    "IoU": 0.0,
+                    "TN": 21299165,
+                    "TP": 0,
+                    "n_pred": 35,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00046.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00046.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00056.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00056.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7460183524944626,
+                    "FN": 5398,
+                    "FP": 4234,
+                    "IoU": 0.5949196736479099,
+                    "TN": 10461982,
+                    "TP": 14146,
+                    "n_pred": 18380,
+                    "n_ref": 19544
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00058.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00058.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.64761286131861,
+                    "FN": 386,
+                    "FP": 1784,
+                    "IoU": 0.47886647454370795,
+                    "TN": 10481596,
+                    "TP": 1994,
+                    "n_pred": 3778,
+                    "n_ref": 2380
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00061.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00061.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 3724,
+                    "FP": 5273,
+                    "IoU": 0.0,
+                    "TN": 21290203,
+                    "TP": 0,
+                    "n_pred": 5273,
+                    "n_ref": 3724
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00062.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00062.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00067.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00067.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 1211,
+                    "FP": 140,
+                    "IoU": 0.0,
+                    "TN": 10484409,
+                    "TP": 0,
+                    "n_pred": 140,
+                    "n_ref": 1211
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00072.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00072.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5887114908927367,
+                    "FN": 386,
+                    "FP": 1443,
+                    "IoU": 0.417144678138942,
+                    "TN": 10482622,
+                    "TP": 1309,
+                    "n_pred": 2752,
+                    "n_ref": 1695
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00076.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00076.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.3639899972214504,
+                    "FN": 232,
+                    "FP": 2057,
+                    "IoU": 0.22248641304347827,
+                    "TN": 10482816,
+                    "TP": 655,
+                    "n_pred": 2712,
+                    "n_ref": 887
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00078.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00078.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 4405,
+                    "IoU": 0.0,
+                    "TN": 21294795,
+                    "TP": 0,
+                    "n_pred": 4405,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00079.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00079.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 2294,
+                    "IoU": 0.0,
+                    "TN": 21296906,
+                    "TP": 0,
+                    "n_pred": 2294,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00085.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00085.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5539842873176206,
+                    "FN": 1104,
+                    "FP": 883,
+                    "IoU": 0.3831108351443651,
+                    "TN": 21295979,
+                    "TP": 1234,
+                    "n_pred": 2117,
+                    "n_ref": 2338
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00087.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00087.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7177156407469618,
+                    "FN": 1266,
+                    "FP": 4448,
+                    "IoU": 0.5597164432115889,
+                    "TN": 10472782,
+                    "TP": 7264,
+                    "n_pred": 11712,
+                    "n_ref": 8530
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00090.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00090.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5559759626085021,
+                    "FN": 1249,
+                    "FP": 2741,
+                    "IoU": 0.3850184956843403,
+                    "TN": 21292712,
+                    "TP": 2498,
+                    "n_pred": 5239,
+                    "n_ref": 3747
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00098.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00098.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 5013,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 21294187,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 5013
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00103.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00103.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 297,
+                    "IoU": 0.0,
+                    "TN": 21298903,
+                    "TP": 0,
+                    "n_pred": 297,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00104.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00104.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00110.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00110.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 888,
+                    "IoU": 0.0,
+                    "TN": 21298312,
+                    "TP": 0,
+                    "n_pred": 888,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00114.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00114.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 732,
+                    "IoU": 0.0,
+                    "TN": 21298468,
+                    "TP": 0,
+                    "n_pred": 732,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00118.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00118.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.005676442762535478,
+                    "FN": 8404,
+                    "FP": 4,
+                    "IoU": 0.0028462998102466793,
+                    "TN": 21290768,
+                    "TP": 24,
+                    "n_pred": 28,
+                    "n_ref": 8428
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00131.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00131.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 2205,
+                    "FP": 102,
+                    "IoU": 0.0,
+                    "TN": 21296893,
+                    "TP": 0,
+                    "n_pred": 102,
+                    "n_ref": 2205
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00136.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00136.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 2807,
+                    "IoU": 0.0,
+                    "TN": 21296393,
+                    "TP": 0,
+                    "n_pred": 2807,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00152.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00152.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 41,
+                    "IoU": 0.0,
+                    "TN": 21299159,
+                    "TP": 0,
+                    "n_pred": 41,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00166.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00166.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 21299200,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerBal_200epochs__nnUNetPlans__3d_fullres/fold_0/validation/BONN_00169.nii.gz",
+            "reference_file": "/workspace/nnunet/pre/Dataset501_BonnFCD/gt_segmentations/BONN_00169.nii.gz"
+        }
+    ]
+}

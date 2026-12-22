@@ -1,0 +1,19 @@
+{
+  "sha256": "f20bf079d7626e9884c1a9eb8f915c3318c989b2f585a0c0be612bfdcc884ae4",
+  "seed": 42,
+  "n_splits": 5,
+  "stratified_by": [
+    "group",
+    "scanner",
+    "lesion_volume_tertile"
+  ],
+  "grouping": "none required - one scan per subject (verified)",
+  "n_cases": 170,
+  "fold_sizes": [
+    34,
+    34,
+    34,
+    34,
+    34
+  ]
+}

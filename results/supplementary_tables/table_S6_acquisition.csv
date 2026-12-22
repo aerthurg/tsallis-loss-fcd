@@ -1,0 +1,13 @@
+cohort,modality,scanner,acquisition,n_patients,n_controls,inplane_voxel_mm,through_plane_voxel_mm,slice_thickness_mm,TR_ms,TE_ms,TI_ms,flip_angle_deg
+Bonn,T1w,Trio,3D,43,0,1,1,1,1570,3.42,800,15
+Bonn,T1w,TrioTim,3D,42,85,0.8--1,0.8--1,0.8--1,1570--1660,2.54--2.75,800--850,9--15
+Bonn,FLAIR,Trio,3D,36,0,1,1,1,7000,372,2220,120--150
+Bonn,FLAIR,Trio,2D,7,0,0.67--0.72,3.67--5.2,3.5--4,9300--10000,97--136,2500--2650,90--150
+Bonn,FLAIR,TrioTim,3D,42,85,1,1--1.03,1,5000--6000,388,1800--2100,120
+IDEAS,T1w,DISCOVERY MR750,3D,8,68,0.94--1.05,1--1.2,1--1.2,not in release,not in release,400--450,11--12
+IDEAS,T1w,SIGNA EXCITE,3D,4,0,0.94,1.1,1.1,not in release,not in release,450,20
+IDEAS,T1w,SIGNA HDx,3D,21,15,0.94--1.09,1.1--1.5,1.1--1.5,not in release,not in release,400--450,13--20
+IDEAS,FLAIR,DISCOVERY MR750,3D,6,68,1,1,1,not in release,not in release,1861--2301,90
+IDEAS,FLAIR,DISCOVERY MR750,2D,2,0,0.94,2,2,not in release,not in release,1895--1896,90
+IDEAS,FLAIR,SIGNA EXCITE,2D,4,0,0.94,5,5,not in release,not in release,2250,90
+IDEAS,FLAIR,SIGNA HDx,2D,21,15,0.94,3--5,3--5,not in release,not in release,2250,90

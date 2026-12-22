@@ -1,0 +1,18 @@
+{
+  "volume_missed_vs_detected_mannwhitney_p": 0.030284609731366482,
+  "volume_median_missed_mm3": 1640.0,
+  "volume_median_detected_mm3": 2369.5,
+  "tertile_edges_mm3": [
+    193.0,
+    1673.9533128738403,
+    2815.0,
+    51619.0
+  ],
+  "subtype_IIb_vs_IIa_fisher_p_bonn": 0.039591201356614966,
+  "bonn_flair_3d_isotropic_1mm": 163,
+  "bonn_flair_2d": 7,
+  "ideas_patient_flair_2d": 27,
+  "ideas_patient_flair_2d_slice_mm": "2--5",
+  "bonn_flair_2d_slice_mm": "3.5--4",
+  "bonn_patients_with_fp_cluster": 12
+}

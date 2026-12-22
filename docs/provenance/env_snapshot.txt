@@ -1,0 +1,9 @@
+# snapshot 20261209T030824Z
+python: Python 3.12.16
+torch:  2.14.1+cu130
+rclone: rclone v1.60.1-DEV
+--- nnU-Net / threading environment ---
+CUDA_HOME=/usr/local/cuda
+CUDA_VERSION=13.0.3
+PYTORCH_BACKEND=cu130
+PYTORCH_VERSION=2.14.1

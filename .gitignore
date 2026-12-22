@@ -1,0 +1,32 @@
+# 1. Data and model weights
+data/
+nnunet/
+.hf_upload/
+
+# 2. Outputs that a rerun recreates
+results/logs/
+results/runs/*/progress.png
+synth/
+
+# 3. Manuscript: kept private until the article is published
+paper/
+
+# 4. Private working files of the authors (the protocol is summarised in README.md)
+protocol/
+_archive/
+_to_delete/
+notes/
+figcases/
+references/
+revised_references/
+
+# 5. Caches and editor files
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+.venv-backups/
+.cache/

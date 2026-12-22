@@ -1,0 +1,573 @@
+cohort,case_id,group,modality,file,dim_x,dim_y,dim_z,vox_x_mm,vox_y_mm,vox_z_mm,ManufacturersModelName,MagneticFieldStrength,MRAcquisitionType,RepetitionTime,EchoTime,InversionTime,FlipAngle,SliceThickness,ReceiveCoilName,ProtocolName
+Bonn,BONN_00001,fcd,T1w,sub-00001_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00001,fcd,FLAIR,sub-00001_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00002,hc,T1w,sub-00002_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00002,hc,FLAIR,sub-00002_acq-T2sel_FLAIR.nii.gz,157,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00003,fcd,T1w,sub-00003_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00003,fcd,FLAIR,sub-00003_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00004,fcd,T1w,sub-00004_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00004,fcd,FLAIR,sub-00004_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00005,hc,T1w,sub-00005_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00005,hc,FLAIR,sub-00005_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00006,fcd,T1w,sub-00006_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00006,fcd,FLAIR,sub-00006_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,NV_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00007,hc,T1w,sub-00007_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00007,hc,FLAIR,sub-00007_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00008,hc,T1w,sub-00008_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00008,hc,FLAIR,sub-00008_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00009,fcd,T1w,sub-00009_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00009,fcd,FLAIR,sub-00009_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00010,fcd,T1w,sub-00010_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00010,fcd,FLAIR,sub-00010_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00011,hc,T1w,sub-00011_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00011,hc,FLAIR,sub-00011_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00012,hc,T1w,sub-00012_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00012,hc,FLAIR,sub-00012_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00013,hc,T1w,sub-00013_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00013,hc,FLAIR,sub-00013_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00014,fcd,T1w,sub-00014_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00014,fcd,FLAIR,sub-00014_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00015,fcd,T1w,sub-00015_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00015,fcd,FLAIR,sub-00015_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00016,fcd,T1w,sub-00016_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00016,fcd,FLAIR,sub-00016_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00017,hc,T1w,sub-00017_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00017,hc,FLAIR,sub-00017_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00018,fcd,T1w,sub-00018_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00018,fcd,FLAIR,sub-00018_acq-corhipp4mm_FLAIR.nii.gz,336,384,38,0.6667,0.6667,4.4,Trio,3,2D,9.64,0.136,2.55,90,4,8_Channel_Head,"flair_cor_hipp_4mm_0,7x0,7"
+Bonn,BONN_00019,hc,T1w,sub-00019_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00019,hc,FLAIR,sub-00019_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00020,fcd,T1w,sub-00020_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00020,fcd,FLAIR,sub-00020_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00021,hc,T1w,sub-00021_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00021,hc,FLAIR,sub-00021_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00022,hc,T1w,sub-00022_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00022,hc,FLAIR,sub-00022_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00023,hc,T1w,sub-00023_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00023,hc,FLAIR,sub-00023_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00024,fcd,T1w,sub-00024_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00024,fcd,FLAIR,sub-00024_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00025,hc,T1w,sub-00025_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00025,hc,FLAIR,sub-00025_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00026,hc,T1w,sub-00026_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00026,hc,FLAIR,sub-00026_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00027,fcd,T1w,sub-00027_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00027,fcd,FLAIR,sub-00027_acq-traAcpc4mm_FLAIR.nii.gz,336,384,36,0.6667,0.6667,3.675,Trio,3,2D,9.64,0.136,2.55,90,3.5,8_Channel_Head,"flair_tra_acpc_4mm_0,7x0,7"
+Bonn,BONN_00028,hc,T1w,sub-00028_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00028,hc,FLAIR,sub-00028_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00029,hc,T1w,sub-00029_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00029,hc,FLAIR,sub-00029_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00030,hc,T1w,sub-00030_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00030,hc,FLAIR,sub-00030_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00031,hc,T1w,sub-00031_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00031,hc,FLAIR,sub-00031_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00032,fcd,T1w,sub-00032_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00032,fcd,FLAIR,sub-00032_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00033,fcd,T1w,sub-00033_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00033,fcd,FLAIR,sub-00033_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00034,fcd,T1w,sub-00034_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00034,fcd,FLAIR,sub-00034_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00035,hc,T1w,sub-00035_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00035,hc,FLAIR,sub-00035_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00036,hc,T1w,sub-00036_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00036,hc,FLAIR,sub-00036_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00037,hc,T1w,sub-00037_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00037,hc,FLAIR,sub-00037_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00038,fcd,T1w,sub-00038_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00038,fcd,FLAIR,sub-00038_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00039,hc,T1w,sub-00039_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00039,hc,FLAIR,sub-00039_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00040,fcd,T1w,sub-00040_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00040,fcd,FLAIR,sub-00040_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00041,hc,T1w,sub-00041_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00041,hc,FLAIR,sub-00041_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0312,1.0312,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00042,hc,T1w,sub-00042_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00042,hc,FLAIR,sub-00042_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00043,fcd,T1w,sub-00043_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00043,fcd,FLAIR,sub-00043_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00044,fcd,T1w,sub-00044_acq-iso08_T1w.nii.gz,192,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00275,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00044,fcd,FLAIR,sub-00044_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00045,hc,T1w,sub-00045_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00045,hc,FLAIR,sub-00045_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00046,hc,T1w,sub-00046_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00046,hc,FLAIR,sub-00046_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00047,fcd,T1w,sub-00047_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00047,fcd,FLAIR,sub-00047_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00048,fcd,T1w,sub-00048_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00048,fcd,FLAIR,sub-00048_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00049,hc,T1w,sub-00049_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00049,hc,FLAIR,sub-00049_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00050,fcd,T1w,sub-00050_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00050,fcd,FLAIR,sub-00050_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00051,hc,T1w,sub-00051_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00051,hc,FLAIR,sub-00051_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00052,hc,T1w,sub-00052_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00052,hc,FLAIR,sub-00052_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00053,fcd,T1w,sub-00053_acq-sag111VNS_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,CP_Head,t1_mpr_ns_sag_1x1x1_VNS
+Bonn,BONN_00053,fcd,FLAIR,sub-00053_acq-traacpcVNS_FLAIR.nii.gz,320,320,30,0.6875,0.6875,5.2,Trio,3,2D,10,0.097,2.5,150,4,CP_Head,flair_tra_acpc_VNS
+Bonn,BONN_00054,hc,T1w,sub-00054_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00054,hc,FLAIR,sub-00054_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00055,fcd,T1w,sub-00055_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00055,fcd,FLAIR,sub-00055_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00056,hc,T1w,sub-00056_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00056,hc,FLAIR,sub-00056_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00057,hc,T1w,sub-00057_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00057,hc,FLAIR,sub-00057_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00058,fcd,T1w,sub-00058_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,2.89362,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00058,fcd,FLAIR,sub-00058_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,2.89362,3D,7,0.372,2.22,150,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00059,fcd,T1w,sub-00059_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00059,fcd,FLAIR,sub-00059_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00060,fcd,T1w,sub-00060_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00060,fcd,FLAIR,sub-00060_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00061,fcd,T1w,sub-00061_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00061,fcd,FLAIR,sub-00061_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00062,fcd,T1w,sub-00062_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00062,fcd,FLAIR,sub-00062_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00063,fcd,T1w,sub-00063_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00063,fcd,FLAIR,sub-00063_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00064,fcd,T1w,sub-00064_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00064,fcd,FLAIR,sub-00064_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00065,fcd,T1w,sub-00065_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00065,fcd,FLAIR,sub-00065_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00066,fcd,T1w,sub-00066_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00066,fcd,FLAIR,sub-00066_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00067,hc,T1w,sub-00067_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00067,hc,FLAIR,sub-00067_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00068,fcd,T1w,sub-00068_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00068,fcd,FLAIR,sub-00068_acq-32ch10_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,6,0.388,2.1,120,1,32Ch_Head,flair_32ch_iso_1.0
+Bonn,BONN_00069,hc,T1w,sub-00069_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00069,hc,FLAIR,sub-00069_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00070,hc,T1w,sub-00070_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00070,hc,FLAIR,sub-00070_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00071,fcd,T1w,sub-00071_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00071,fcd,FLAIR,sub-00071_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00072,fcd,T1w,sub-00072_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00072,fcd,FLAIR,sub-00072_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00073,fcd,T1w,sub-00073_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00073,fcd,FLAIR,sub-00073_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00074,fcd,T1w,sub-00074_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00074,fcd,FLAIR,sub-00074_acq-cor3mmOPT_FLAIR.nii.gz,280,320,35,0.7188,0.7188,5.07,Trio,3,2D,9.99,0.105,2.65,150,3.9,8_Channel_Head,flair_cor_3mm_0.7_acpc_opt
+Bonn,BONN_00075,hc,T1w,sub-00075_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00075,hc,FLAIR,sub-00075_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00076,fcd,T1w,sub-00076_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00076,fcd,FLAIR,sub-00076_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00077,fcd,T1w,sub-00077_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00077,fcd,FLAIR,sub-00077_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00078,fcd,T1w,sub-00078_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00078,fcd,FLAIR,sub-00078_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00079,hc,T1w,sub-00079_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00079,hc,FLAIR,sub-00079_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00080,fcd,T1w,sub-00080_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00080,fcd,FLAIR,sub-00080_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00081,fcd,T1w,sub-00081_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00081,fcd,FLAIR,sub-00081_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00082,hc,T1w,sub-00082_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00082,hc,FLAIR,sub-00082_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00083,fcd,T1w,sub-00083_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00083,fcd,FLAIR,sub-00083_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00084,hc,T1w,sub-00084_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00084,hc,FLAIR,sub-00084_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00085,hc,T1w,sub-00085_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00085,hc,FLAIR,sub-00085_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00086,hc,T1w,sub-00086_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00086,hc,FLAIR,sub-00086_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00087,fcd,T1w,sub-00087_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00087,fcd,FLAIR,sub-00087_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00088,hc,T1w,sub-00088_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00088,hc,FLAIR,sub-00088_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00089,fcd,T1w,sub-00089_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00089,fcd,FLAIR,sub-00089_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00090,fcd,T1w,sub-00090_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00090,fcd,FLAIR,sub-00090_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00091,fcd,T1w,sub-00091_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00091,fcd,FLAIR,sub-00091_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00092,fcd,T1w,sub-00092_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00092,fcd,FLAIR,sub-00092_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00093,hc,T1w,sub-00093_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00093,hc,FLAIR,sub-00093_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00094,hc,T1w,sub-00094_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00094,hc,FLAIR,sub-00094_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00095,fcd,T1w,sub-00095_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00095,fcd,FLAIR,sub-00095_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00096,hc,T1w,sub-00096_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00096,hc,FLAIR,sub-00096_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00097,fcd,T1w,sub-00097_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00097,fcd,FLAIR,sub-00097_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00098,fcd,T1w,sub-00098_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00098,fcd,FLAIR,sub-00098_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00099,fcd,T1w,sub-00099_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00099,fcd,FLAIR,sub-00099_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00100,fcd,T1w,sub-00100_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00100,fcd,FLAIR,sub-00100_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00101,fcd,T1w,sub-00101_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00101,fcd,FLAIR,sub-00101_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00102,hc,T1w,sub-00102_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00102,hc,FLAIR,sub-00102_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00103,fcd,T1w,sub-00103_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00103,fcd,FLAIR,sub-00103_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00104,hc,T1w,sub-00104_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00104,hc,FLAIR,sub-00104_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00105,fcd,T1w,sub-00105_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00105,fcd,FLAIR,sub-00105_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00106,hc,T1w,sub-00106_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00106,hc,FLAIR,sub-00106_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00107,fcd,T1w,sub-00107_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00107,fcd,FLAIR,sub-00107_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00108,fcd,T1w,sub-00108_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00108,fcd,FLAIR,sub-00108_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00109,fcd,T1w,sub-00109_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00109,fcd,FLAIR,sub-00109_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00110,hc,T1w,sub-00110_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00110,hc,FLAIR,sub-00110_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00111,hc,T1w,sub-00111_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00111,hc,FLAIR,sub-00111_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00112,fcd,T1w,sub-00112_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00112,fcd,FLAIR,sub-00112_acq-tra4mm_FLAIR.nii.gz,280,320,35,0.7188,0.7188,4.4,Trio,3,2D,9.3,0.106,2.5,150,4,8_Channel_Head,flair_tra_4mm 0.7x0.7
+Bonn,BONN_00113,hc,T1w,sub-00113_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00113,hc,FLAIR,sub-00113_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00114,hc,T1w,sub-00114_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00114,hc,FLAIR,sub-00114_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00115,fcd,T1w,sub-00115_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00115,fcd,FLAIR,sub-00115_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00116,fcd,T1w,sub-00116_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00116,fcd,FLAIR,sub-00116_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00117,hc,T1w,sub-00117_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00117,hc,FLAIR,sub-00117_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00118,hc,T1w,sub-00118_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00118,hc,FLAIR,sub-00118_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00119,hc,T1w,sub-00119_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00119,hc,FLAIR,sub-00119_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00120,fcd,T1w,sub-00120_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00120,fcd,FLAIR,sub-00120_acq-corAcpc4mm_FLAIR.nii.gz,336,384,35,0.6667,0.6667,4.4,Trio,3,2D,9.64,0.136,2.55,90,4,8_Channel_Head,"flair_cor_acpc_4mm_0,7x0,7"
+Bonn,BONN_00121,fcd,T1w,sub-00121_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00121,fcd,FLAIR,sub-00121_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00122,fcd,T1w,sub-00122_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00122,fcd,FLAIR,sub-00122_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00123,fcd,T1w,sub-00123_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00123,fcd,FLAIR,sub-00123_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00124,hc,T1w,sub-00124_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00124,hc,FLAIR,sub-00124_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00125,fcd,T1w,sub-00125_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00125,fcd,FLAIR,sub-00125_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,150,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00126,fcd,T1w,sub-00126_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00126,fcd,FLAIR,sub-00126_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00127,hc,T1w,sub-00127_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00127,hc,FLAIR,sub-00127_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00128,fcd,T1w,sub-00128_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00128,fcd,FLAIR,sub-00128_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00129,hc,T1w,sub-00129_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00129,hc,FLAIR,sub-00129_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00130,fcd,T1w,sub-00130_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,2.89362,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00130,fcd,FLAIR,sub-00130_acq-cor4mm_FLAIR.nii.gz,280,320,40,0.7188,0.7188,5.2,Trio,2.89362,2D,9.78,0.106,2.5,150,4,8_Channel_Head,flair_cor_4mm_0.7x0.7
+Bonn,BONN_00131,fcd,T1w,sub-00131_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00131,fcd,FLAIR,sub-00131_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00132,fcd,T1w,sub-00132_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00132,fcd,FLAIR,sub-00132_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00133,fcd,T1w,sub-00133_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00133,fcd,FLAIR,sub-00133_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00134,fcd,T1w,sub-00134_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00134,fcd,FLAIR,sub-00134_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00135,hc,T1w,sub-00135_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00135,hc,FLAIR,sub-00135_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00136,fcd,T1w,sub-00136_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00136,fcd,FLAIR,sub-00136_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00137,hc,T1w,sub-00137_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00137,hc,FLAIR,sub-00137_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00138,fcd,T1w,sub-00138_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00138,fcd,FLAIR,sub-00138_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00139,fcd,T1w,sub-00139_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00139,fcd,FLAIR,sub-00139_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00140,fcd,T1w,sub-00140_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,1.57,0.00342,0.8,15,1,8_Channel_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00140,fcd,FLAIR,sub-00140_acq-tse3dvfl_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,Trio,3,3D,7,0.372,2.22,120,1,8_Channel_Head,flair_tse3dvfl_opt_fov_big
+Bonn,BONN_00141,fcd,T1w,sub-00141_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00141,fcd,FLAIR,sub-00141_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00142,fcd,T1w,sub-00142_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00142,fcd,FLAIR,sub-00142_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00143,hc,T1w,sub-00143_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00143,hc,FLAIR,sub-00143_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00144,fcd,T1w,sub-00144_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00144,fcd,FLAIR,sub-00144_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00145,fcd,T1w,sub-00145_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00145,fcd,FLAIR,sub-00145_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00146,fcd,T1w,sub-00146_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00146,fcd,FLAIR,sub-00146_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00147,hc,T1w,sub-00147_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00147,hc,FLAIR,sub-00147_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00148,hc,T1w,sub-00148_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00148,hc,FLAIR,sub-00148_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00149,hc,T1w,sub-00149_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00149,hc,FLAIR,sub-00149_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00150,hc,T1w,sub-00150_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00150,hc,FLAIR,sub-00150_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00151,hc,T1w,sub-00151_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00151,hc,FLAIR,sub-00151_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00152,hc,T1w,sub-00152_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00152,hc,FLAIR,sub-00152_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00153,hc,T1w,sub-00153_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00153,hc,FLAIR,sub-00153_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00154,hc,T1w,sub-00154_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00154,hc,FLAIR,sub-00154_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00155,hc,T1w,sub-00155_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00155,hc,FLAIR,sub-00155_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00156,hc,T1w,sub-00156_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00156,hc,FLAIR,sub-00156_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00157,hc,T1w,sub-00157_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00157,hc,FLAIR,sub-00157_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00158,hc,T1w,sub-00158_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00158,hc,FLAIR,sub-00158_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00159,hc,T1w,sub-00159_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00159,hc,FLAIR,sub-00159_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00160,hc,T1w,sub-00160_acq-sag111_T1w.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,1.57,0.00275,0.8,15,1,32Ch_Head,t1_mpr_ns_sag_1x1x1
+Bonn,BONN_00160,hc,FLAIR,sub-00160_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00161,hc,T1w,sub-00161_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00161,hc,FLAIR,sub-00161_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00162,hc,T1w,sub-00162_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00162,hc,FLAIR,sub-00162_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00163,hc,T1w,sub-00163_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00163,hc,FLAIR,sub-00163_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00164,hc,T1w,sub-00164_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00164,hc,FLAIR,sub-00164_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00165,hc,T1w,sub-00165_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00165,hc,FLAIR,sub-00165_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00166,hc,T1w,sub-00166_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00166,hc,FLAIR,sub-00166_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00167,hc,T1w,sub-00167_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00167,hc,FLAIR,sub-00167_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00168,hc,T1w,sub-00168_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00168,hc,FLAIR,sub-00168_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00169,hc,T1w,sub-00169_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00169,hc,FLAIR,sub-00169_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+Bonn,BONN_00170,hc,T1w,sub-00170_acq-iso08_T1w.nii.gz,208,320,320,0.8,0.8,0.8,TrioTim,3,3D,1.66,0.00254,0.85,9,0.8,32Ch_Head,t1_mpr_32ch_iso_0.8
+Bonn,BONN_00170,hc,FLAIR,sub-00170_acq-T2sel_FLAIR.nii.gz,160,256,256,1.0,1.0,1.0,TrioTim,3,3D,5,0.388,1.8,120,1,32Ch_Head,flair_32ch_iso_1.0_T2sel
+IDEAS,IDEAS_C4001,hc,T1w,sub-4001_T1w.nii.gz,256,220,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4001,hc,FLAIR,sub-4001_FLAIR.nii.gz,256,220,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4002,hc,T1w,sub-4002_T1w.nii.gz,256,170,256,0.9375,1.0998,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4002,hc,FLAIR,sub-4002_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0002,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4003,hc,T1w,sub-4003_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4003,hc,FLAIR,sub-4003_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.873,90,1,,
+IDEAS,IDEAS_C4004,hc,T1w,sub-4004_T1w.nii.gz,256,170,256,0.9375,1.0997,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4004,hc,FLAIR,sub-4004_FLAIR.nii.gz,256,256,32,0.9375,0.9375,4.9999,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4005,hc,T1w,sub-4005_T1w.nii.gz,256,204,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4005,hc,FLAIR,sub-4005_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.862,90,1,,
+IDEAS,IDEAS_C4006,hc,T1w,sub-4006_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4006,hc,FLAIR,sub-4006_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4007,hc,T1w,sub-4007_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4007,hc,FLAIR,sub-4007_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.886,90,1,,
+IDEAS,IDEAS_C4008,hc,T1w,sub-4008_T1w.nii.gz,256,160,256,0.9375,1.1002,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4008,hc,FLAIR,sub-4008_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4009,hc,T1w,sub-4009_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4009,hc,FLAIR,sub-4009_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.873,90,1,,
+IDEAS,IDEAS_C4011,hc,T1w,sub-4011_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4011,hc,FLAIR,sub-4011_FLAIR.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.871,90,1,,
+IDEAS,IDEAS_C4012,hc,T1w,sub-4012_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4012,hc,FLAIR,sub-4012_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.864,90,1,,
+IDEAS,IDEAS_C4013,hc,T1w,sub-4013_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4013,hc,FLAIR,sub-4013_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.871,90,1,,
+IDEAS,IDEAS_C4015,hc,T1w,sub-4015_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4015,hc,FLAIR,sub-4015_FLAIR.nii.gz,256,204,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.876,90,1,,
+IDEAS,IDEAS_C4016,hc,T1w,sub-4016_T1w.nii.gz,256,170,256,0.9375,1.1002,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4016,hc,FLAIR,sub-4016_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4018,hc,T1w,sub-4018_T1w.nii.gz,256,216,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4018,hc,FLAIR,sub-4018_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4019,hc,T1w,sub-4019_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4019,hc,FLAIR,sub-4019_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4020,hc,T1w,sub-4020_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4020,hc,FLAIR,sub-4020_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.871,90,1,,
+IDEAS,IDEAS_C4021,hc,T1w,sub-4021_T1w.nii.gz,256,124,256,0.9375,1.4998,0.9375,SIGNA HDx,3,,,,0.45,20,1.5,,
+IDEAS,IDEAS_C4021,hc,FLAIR,sub-4021_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4023,hc,T1w,sub-4023_T1w.nii.gz,256,212,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4023,hc,FLAIR,sub-4023_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.866,90,1,,
+IDEAS,IDEAS_C4024,hc,T1w,sub-4024_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4024,hc,FLAIR,sub-4024_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.869,90,1,,
+IDEAS,IDEAS_C4025,hc,T1w,sub-4025_T1w.nii.gz,256,226,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4025,hc,FLAIR,sub-4025_FLAIR.nii.gz,256,198,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.871,90,1,,
+IDEAS,IDEAS_C4026,hc,T1w,sub-4026_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4026,hc,FLAIR,sub-4026_FLAIR.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4027,hc,T1w,sub-4027_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4027,hc,FLAIR,sub-4027_FLAIR.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4028,hc,T1w,sub-4028_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4028,hc,FLAIR,sub-4028_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4029,hc,T1w,sub-4029_T1w.nii.gz,256,216,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4029,hc,FLAIR,sub-4029_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.868,90,1,,
+IDEAS,IDEAS_C4030,hc,T1w,sub-4030_T1w.nii.gz,256,222,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4030,hc,FLAIR,sub-4030_FLAIR.nii.gz,256,194,256,1.0,1.0003,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4031,hc,T1w,sub-4031_T1w.nii.gz,256,170,256,0.9375,1.0998,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4031,hc,FLAIR,sub-4031_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4034,hc,T1w,sub-4034_T1w.nii.gz,256,232,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4034,hc,FLAIR,sub-4034_FLAIR.nii.gz,256,216,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.866,90,1,,
+IDEAS,IDEAS_C4035,hc,T1w,sub-4035_T1w.nii.gz,256,208,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4035,hc,FLAIR,sub-4035_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.865,90,1,,
+IDEAS,IDEAS_C4037,hc,T1w,sub-4037_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4037,hc,FLAIR,sub-4037_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4038,hc,T1w,sub-4038_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4038,hc,FLAIR,sub-4038_FLAIR.nii.gz,256,204,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4039,hc,T1w,sub-4039_T1w.nii.gz,256,158,256,0.9375,1.0997,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4039,hc,FLAIR,sub-4039_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4040,hc,T1w,sub-4040_T1w.nii.gz,256,196,256,1.0938,1.0998,1.0938,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4040,hc,FLAIR,sub-4040_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0002,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4041,hc,T1w,sub-4041_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4041,hc,FLAIR,sub-4041_FLAIR.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4042,hc,T1w,sub-4042_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4042,hc,FLAIR,sub-4042_FLAIR.nii.gz,220,256,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4043,hc,T1w,sub-4043_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4043,hc,FLAIR,sub-4043_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.868,90,1,,
+IDEAS,IDEAS_C4045,hc,T1w,sub-4045_T1w.nii.gz,256,240,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4045,hc,FLAIR,sub-4045_FLAIR.nii.gz,256,216,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,1.861,90,1,,
+IDEAS,IDEAS_C4046,hc,T1w,sub-4046_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4046,hc,FLAIR,sub-4046_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4047,hc,T1w,sub-4047_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4047,hc,FLAIR,sub-4047_FLAIR.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.869,90,1,,
+IDEAS,IDEAS_C4048,hc,T1w,sub-4048_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4048,hc,FLAIR,sub-4048_FLAIR.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4049,hc,T1w,sub-4049_T1w.nii.gz,256,196,256,1.0938,1.1,1.0938,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4049,hc,FLAIR,sub-4049_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0002,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4051,hc,T1w,sub-4051_T1w.nii.gz,256,228,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4051,hc,FLAIR,sub-4051_FLAIR.nii.gz,256,200,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4052,hc,T1w,sub-4052_T1w.nii.gz,256,220,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4052,hc,FLAIR,sub-4052_FLAIR.nii.gz,256,220,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4053,hc,T1w,sub-4053_T1w.nii.gz,256,216,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4053,hc,FLAIR,sub-4053_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.882,90,1,,
+IDEAS,IDEAS_C4054,hc,T1w,sub-4054_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4054,hc,FLAIR,sub-4054_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0003,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4055,hc,T1w,sub-4055_T1w.nii.gz,256,230,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4055,hc,FLAIR,sub-4055_FLAIR.nii.gz,256,210,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4057,hc,T1w,sub-4057_T1w.nii.gz,256,236,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4057,hc,FLAIR,sub-4057_FLAIR.nii.gz,256,208,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4058,hc,T1w,sub-4058_T1w.nii.gz,256,216,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4058,hc,FLAIR,sub-4058_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4059,hc,T1w,sub-4059_T1w.nii.gz,256,238,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4059,hc,FLAIR,sub-4059_FLAIR.nii.gz,256,208,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.866,90,1,,
+IDEAS,IDEAS_C4061,hc,T1w,sub-4061_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4061,hc,FLAIR,sub-4061_FLAIR.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.87,90,1,,
+IDEAS,IDEAS_C4062,hc,T1w,sub-4062_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4062,hc,FLAIR,sub-4062_FLAIR.nii.gz,256,192,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.876,90,1,,
+IDEAS,IDEAS_C4063,hc,T1w,sub-4063_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4063,hc,FLAIR,sub-4063_FLAIR.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.866,90,1,,
+IDEAS,IDEAS_C4064,hc,T1w,sub-4064_T1w.nii.gz,256,220,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4064,hc,FLAIR,sub-4064_FLAIR.nii.gz,256,220,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,1.871,90,1,,
+IDEAS,IDEAS_C4065,hc,T1w,sub-4065_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4065,hc,FLAIR,sub-4065_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0003,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4066,hc,T1w,sub-4066_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4066,hc,FLAIR,sub-4066_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.873,90,1,,
+IDEAS,IDEAS_C4067,hc,T1w,sub-4067_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4067,hc,FLAIR,sub-4067_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4068,hc,T1w,sub-4068_T1w.nii.gz,256,160,256,0.9375,1.0999,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4068,hc,FLAIR,sub-4068_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4069,hc,T1w,sub-4069_T1w.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4069,hc,FLAIR,sub-4069_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.87,90,1,,
+IDEAS,IDEAS_C4070,hc,T1w,sub-4070_T1w.nii.gz,256,170,256,0.9375,1.0999,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4070,hc,FLAIR,sub-4070_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4073,hc,T1w,sub-4073_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4073,hc,FLAIR,sub-4073_FLAIR.nii.gz,256,208,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4074,hc,T1w,sub-4074_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4074,hc,FLAIR,sub-4074_FLAIR.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.863,90,1,,
+IDEAS,IDEAS_C4077,hc,T1w,sub-4077_T1w.nii.gz,256,222,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4077,hc,FLAIR,sub-4077_FLAIR.nii.gz,256,210,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.871,90,1,,
+IDEAS,IDEAS_C4078,hc,T1w,sub-4078_T1w.nii.gz,256,216,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4078,hc,FLAIR,sub-4078_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4079,hc,T1w,sub-4079_T1w.nii.gz,256,226,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4079,hc,FLAIR,sub-4079_FLAIR.nii.gz,256,196,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.868,90,1,,
+IDEAS,IDEAS_C4080,hc,T1w,sub-4080_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4080,hc,FLAIR,sub-4080_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4081,hc,T1w,sub-4081_T1w.nii.gz,256,196,256,1.0938,1.1,1.0938,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4081,hc,FLAIR,sub-4081_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4082,hc,T1w,sub-4082_T1w.nii.gz,256,216,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4082,hc,FLAIR,sub-4082_FLAIR.nii.gz,256,196,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.876,90,1,,
+IDEAS,IDEAS_C4083,hc,T1w,sub-4083_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4083,hc,FLAIR,sub-4083_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.866,90,1,,
+IDEAS,IDEAS_C4084,hc,T1w,sub-4084_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4084,hc,FLAIR,sub-4084_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4085,hc,T1w,sub-4085_T1w.nii.gz,256,232,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4085,hc,FLAIR,sub-4085_FLAIR.nii.gz,256,208,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4087,hc,T1w,sub-4087_T1w.nii.gz,256,220,256,1.0,1.0005,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4087,hc,FLAIR,sub-4087_FLAIR.nii.gz,256,220,256,1.0,1.0005,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4088,hc,T1w,sub-4088_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4088,hc,FLAIR,sub-4088_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.862,90,1,,
+IDEAS,IDEAS_C4089,hc,T1w,sub-4089_T1w.nii.gz,256,212,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4089,hc,FLAIR,sub-4089_FLAIR.nii.gz,256,220,256,1.0,1.0001,1.0,DISCOVERY MR750,3,,,,1.865,90,1,,
+IDEAS,IDEAS_C4090,hc,T1w,sub-4090_T1w.nii.gz,256,216,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4090,hc,FLAIR,sub-4090_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4091,hc,T1w,sub-4091_T1w.nii.gz,256,208,256,1.0,0.9997,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4091,hc,FLAIR,sub-4091_FLAIR.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.865,90,1,,
+IDEAS,IDEAS_C4092,hc,T1w,sub-4092_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4092,hc,FLAIR,sub-4092_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_C4093,hc,T1w,sub-4093_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_C4093,hc,FLAIR,sub-4093_FLAIR.nii.gz,256,256,32,0.9375,0.9375,4.9998,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_C4095,hc,T1w,sub-4095_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4095,hc,FLAIR,sub-4095_FLAIR.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4096,hc,T1w,sub-4096_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4096,hc,FLAIR,sub-4096_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_C4097,hc,T1w,sub-4097_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4097,hc,FLAIR,sub-4097_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.869,90,1,,
+IDEAS,IDEAS_C4098,hc,T1w,sub-4098_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4098,hc,FLAIR,sub-4098_FLAIR.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,1.873,90,1,,
+IDEAS,IDEAS_C4099,hc,T1w,sub-4099_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4099,hc,FLAIR,sub-4099_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.874,90,1,,
+IDEAS,IDEAS_C4100,hc,T1w,sub-4100_T1w.nii.gz,256,216,256,1.0,1.0003,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_C4100,hc,FLAIR,sub-4100_FLAIR.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,1.867,90,1,,
+IDEAS,IDEAS_P100,fcd2,T1w,sub-100_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P100,fcd2,FLAIR,sub-100_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.5001,SIGNA HDx,3,,,,2.25,90,3.5,,
+IDEAS,IDEAS_P103,fcd2,T1w,sub-103_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_P103,fcd2,FLAIR,sub-103_FLAIR.nii.gz,172,256,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,2.297,90,1,,
+IDEAS,IDEAS_P110,fcd2,T1w,sub-110_T1w.nii.gz,256,160,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P110,fcd2,FLAIR,sub-110_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0002,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P116,fcd2,T1w,sub-116_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_P116,fcd2,FLAIR,sub-116_FLAIR.nii.gz,164,256,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,2.297,90,1,,
+IDEAS,IDEAS_P128,fcd2,T1w,sub-128_T1w.nii.gz,256,170,256,0.9375,1.0997,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P128,fcd2,FLAIR,sub-128_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0003,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P138,fcd2,T1w,sub-138_T1w.nii.gz,256,156,256,0.9375,1.1001,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P138,fcd2,FLAIR,sub-138_FLAIR.nii.gz,256,256,32,0.9375,0.9375,4.9998,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P166,fcd2,T1w,sub-166_T1w.nii.gz,256,170,256,0.9375,1.1002,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P166,fcd2,FLAIR,sub-166_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.4999,SIGNA HDx,3,,,,2.25,90,3.5,,
+IDEAS,IDEAS_P172,fcd2,T1w,sub-172_T1w.nii.gz,256,256,96,0.9375,0.9375,1.2,DISCOVERY MR750,3,,,,0.45,12,1.2,,
+IDEAS,IDEAS_P172,fcd2,FLAIR,sub-172_FLAIR.nii.gz,256,116,256,0.9375,1.9999,0.9375,DISCOVERY MR750,3,,,,1.896,90,2,,
+IDEAS,IDEAS_P178,fcd2,T1w,sub-178_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P178,fcd2,FLAIR,sub-178_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.0,SIGNA HDx,3,,,,2.25,90,3,,
+IDEAS,IDEAS_P187,fcd2,T1w,sub-187_T1w.nii.gz,256,196,256,1.0938,1.1,1.0938,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P187,fcd2,FLAIR,sub-187_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.0,SIGNA HDx,3,,,,2.25,90,3,,
+IDEAS,IDEAS_P204,fcd2,T1w,sub-204_T1w.nii.gz,256,170,256,0.9375,1.1002,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P204,fcd2,FLAIR,sub-204_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P209,fcd2,T1w,sub-209_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA EXCITE,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P209,fcd2,FLAIR,sub-209_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA EXCITE,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P214,fcd2,T1w,sub-214_T1w.nii.gz,256,170,256,0.9375,1.0998,0.9375,SIGNA EXCITE,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P214,fcd2,FLAIR,sub-214_FLAIR.nii.gz,256,256,30,0.9375,0.9375,4.9999,SIGNA EXCITE,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P216,fcd2,T1w,sub-216_T1w.nii.gz,256,170,256,0.9375,1.1001,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P216,fcd2,FLAIR,sub-216_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P223,fcd2,T1w,sub-223_T1w.nii.gz,256,170,256,0.9375,1.0999,0.9375,SIGNA EXCITE,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P223,fcd2,FLAIR,sub-223_FLAIR.nii.gz,256,256,30,0.9375,0.9375,4.9998,SIGNA EXCITE,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P226,fcd2,T1w,sub-226_T1w.nii.gz,256,170,256,0.9375,1.1003,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P226,fcd2,FLAIR,sub-226_FLAIR.nii.gz,256,256,32,0.9375,0.9375,4.9998,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P248,fcd2,T1w,sub-248_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P248,fcd2,FLAIR,sub-248_FLAIR.nii.gz,256,256,32,0.9375,0.9375,4.9998,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P254,fcd2,T1w,sub-254_T1w.nii.gz,256,160,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P254,fcd2,FLAIR,sub-254_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.5,SIGNA HDx,3,,,,2.25,90,3.5,,
+IDEAS,IDEAS_P280,fcd2,T1w,sub-280_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P280,fcd2,FLAIR,sub-280_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P285,fcd2,T1w,sub-285_T1w.nii.gz,256,170,256,0.9375,1.1002,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P285,fcd2,FLAIR,sub-285_FLAIR.nii.gz,256,256,32,0.9375,0.9375,4.9997,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P291,fcd2,T1w,sub-291_T1w.nii.gz,256,160,256,0.9375,1.1001,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P291,fcd2,FLAIR,sub-291_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P30,fcd2,T1w,sub-30_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P30,fcd2,FLAIR,sub-30_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.5,SIGNA HDx,3,,,,2.25,90,3.5,,
+IDEAS,IDEAS_P304,fcd2,T1w,sub-304_T1w.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_P304,fcd2,FLAIR,sub-304_FLAIR.nii.gz,256,220,256,1.0,0.9999,1.0,DISCOVERY MR750,3,,,,1.87,90,1,,
+IDEAS,IDEAS_P313,fcd2,T1w,sub-313_T1w.nii.gz,256,166,256,0.9375,1.0998,0.9375,SIGNA HDx,3,,,,0.4,13,1.1,,
+IDEAS,IDEAS_P313,fcd2,FLAIR,sub-313_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.0,SIGNA HDx,3,,,,2.25,90,3,,
+IDEAS,IDEAS_P338,fcd2,T1w,sub-338_T1w.nii.gz,256,170,256,0.9375,1.1,0.9375,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P338,fcd2,FLAIR,sub-338_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.5,SIGNA HDx,3,,,,2.25,90,3.5,,
+IDEAS,IDEAS_P34,fcd2,T1w,sub-34_T1w.nii.gz,256,118,256,0.9375,1.4999,0.9375,SIGNA HDx,3,,,,0.45,20,1.5,,
+IDEAS,IDEAS_P34,fcd2,FLAIR,sub-34_FLAIR.nii.gz,256,256,30,0.9375,0.9375,5.0001,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P345,fcd2,T1w,sub-345_T1w.nii.gz,256,182,256,1.0938,1.1,1.0938,SIGNA HDx,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P345,fcd2,FLAIR,sub-345_FLAIR.nii.gz,256,256,32,0.9375,0.9375,3.0002,SIGNA HDx,3,,,,2.25,90,3,,
+IDEAS,IDEAS_P383,fcd2,T1w,sub-383_T1w.nii.gz,256,220,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_P383,fcd2,FLAIR,sub-383_FLAIR.nii.gz,164,256,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,2.301,90,1,,
+IDEAS,IDEAS_P384,fcd2,T1w,sub-384_T1w.nii.gz,256,120,256,0.9375,1.5,0.9375,SIGNA HDx,3,,,,0.45,20,1.5,,
+IDEAS,IDEAS_P384,fcd2,FLAIR,sub-384_FLAIR.nii.gz,256,256,32,0.9375,0.9375,5.0002,SIGNA HDx,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P411,fcd2,T1w,sub-411_T1w.nii.gz,256,220,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_P411,fcd2,FLAIR,sub-411_FLAIR.nii.gz,256,208,256,1.0,1.0002,1.0,DISCOVERY MR750,3,,,,1.872,90,1,,
+IDEAS,IDEAS_P435,fcd2,T1w,sub-435_T1w.nii.gz,256,170,256,0.9375,1.0996,0.9375,SIGNA EXCITE,3,,,,0.45,20,1.1,,
+IDEAS,IDEAS_P435,fcd2,FLAIR,sub-435_FLAIR.nii.gz,256,256,30,0.9375,0.9375,5.0001,SIGNA EXCITE,3,,,,2.25,90,5,,
+IDEAS,IDEAS_P83,fcd2,T1w,sub-83_T1w.nii.gz,256,220,256,1.0,0.9998,1.0,DISCOVERY MR750,3,,,,0.4,11,1,,
+IDEAS,IDEAS_P83,fcd2,FLAIR,sub-83_FLAIR.nii.gz,164,256,256,1.0,1.0,1.0,DISCOVERY MR750,3,,,,2.293,90,1,,
+IDEAS,IDEAS_P86,fcd2,T1w,sub-86_T1w.nii.gz,256,196,256,1.0547,1.2,1.0547,DISCOVERY MR750,3,,,,0.4,11,1.2,,
+IDEAS,IDEAS_P86,fcd2,FLAIR,sub-86_FLAIR.nii.gz,256,98,256,0.9375,2.0,0.9375,DISCOVERY MR750,3,,,,1.895,90,2,,

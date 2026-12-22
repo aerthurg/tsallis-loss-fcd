@@ -1,0 +1,19 @@
+{
+  "trainer": "nnUNetTrainerTsallis_q03",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q03__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 1000,
+  "n_nonzero_epochs": 91,
+  "max_pseudo_dice": 0.5302,
+  "first_nonzero_epoch": 4,
+  "last_nonzero_epoch": 94,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 95,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}

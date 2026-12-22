@@ -1,0 +1,22 @@
+[2026-12-01T20:10:54Z] PREFLIGHT
+splits_final.json verified: f20bf079d7626e9884c1a9eb8f915c3318c989b2f585a0c0be612bfdcc884ae4
+  logit scale     1: value diff 0.000e+00, max grad diff 0.000e+00  OK
+  logit scale     6: value diff 2.384e-07, max grad diff 0.000e+00  OK
+  logit scale    10: value diff 4.768e-07, max grad diff 0.000e+00  OK
+  logit scale    40: value diff 0.000e+00, max grad diff 0.000e+00  OK
+  logit scale   100: value diff 0.000e+00, max grad diff 0.000e+00  OK
+q=1 reproduces stock CE in value and gradient at logit scales 1, 6, 10, 40, 100
+[2026-12-01T20:11:03Z] PREFLIGHT PASSED  splits=f20bf079d7626e9884c1a9eb8f915c3318c989b2f585a0c0be612bfdcc884ae4  batch_dice=True  provenance gate ok
+[2026-12-01T20:11:06Z] START nnUNetTrainer
+[2026-12-02T11:43:12Z] END nnUNetTrainer  rc=0  55926s  validation=34/34  synced to /workspace/results_sync/nnUNetTrainer
+[2026-12-02T11:43:15Z] START nnUNetTrainerTsallis_q10
+[2026-12-03T04:06:08Z] END nnUNetTrainerTsallis_q10  rc=0  58973s  validation=34/34  synced to /workspace/results_sync/nnUNetTrainerTsallis_q10
+[2026-12-03T04:06:10Z] START nnUNetTrainerTsallis_q15
+[2026-12-03T20:51:46Z] END nnUNetTrainerTsallis_q15  rc=0  60336s  validation=34/34  synced to /workspace/results_sync/nnUNetTrainerTsallis_q15
+[2026-12-03T20:51:48Z] START nnUNetTrainerTsallis_q07
+[2026-12-04T14:02:17Z] END nnUNetTrainerTsallis_q07  rc=0  61829s  validation=34/34  synced to /workspace/results_sync/nnUNetTrainerTsallis_q07
+[2026-12-04T14:02:19Z] START nnUNetTrainerTsallis_q05
+[2026-12-05T06:31:55Z] END nnUNetTrainerTsallis_q05  rc=0  59376s  validation=34/34  synced to /workspace/results_sync/nnUNetTrainerTsallis_q05
+[2026-12-05T06:31:57Z] START nnUNetTrainerTsallis_q03
+[2026-12-05T22:48:37Z] END nnUNetTrainerTsallis_q03  rc=0  58600s  validation=34/34  synced to /workspace/results_sync/nnUNetTrainerTsallis_q03
+[2026-12-05T22:48:37Z] PHASE 1 COMPLETE - all arms verified with 34 validation predictions each

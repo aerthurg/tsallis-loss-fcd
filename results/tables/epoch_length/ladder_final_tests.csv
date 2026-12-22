@@ -1,0 +1,3 @@
+candidate,reference,n_pairs,fp_margin_abs,fp_rel_margin,fp_mean_candidate,fp_mean_reference,fp_median_paired_diff,fp_diff_ci_lo,fp_diff_ci_hi,ci_method,p_tost_equivalence,fp_equivalent,detection_candidate,detection_reference,detection_delta_pp,detection_guard_pass,passes
+nnUNetTrainer_250epochs,nnUNetTrainer,34,0.09558823529411764,0.25,1.8529411764705883,0.38235294117647056,1.0,0.0,2.0,percentile,0.9993850593715218,False,0.8823529411764706,0.8235294117647058,5.882352941176472,True,False
+nnUNetTrainer_500epochs,nnUNetTrainer,34,0.09558823529411764,0.25,0.6176470588235294,0.38235294117647056,0.0,0.0,0.0,percentile,0.18392262594652764,False,0.8235294117647058,0.8235294117647058,0.0,True,False

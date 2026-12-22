@@ -1,0 +1,397 @@
+[2026-12-04T09:29:02Z] POSTHOC DRIVER ARMED; waiting for Phase 1 arm F (nnUNetTrainerTsallis_q03) to end
+[2026-12-05T16:31:45Z] POSTHOC DRIVER ARMED; waiting for Phase 1 arm F (nnUNetTrainerTsallis_q03) to end
+[2026-12-05T22:49:47Z] Phase 1 chain complete; starting post hoc stage 1
+[2026-12-05T22:49:47Z] START nnUNetTrainerTsallis_q07_200_s101 fold 0
+[2026-12-06T02:06:28Z] END nnUNetTrainerTsallis_q07_200_s101 fold 0  rc=0  11798s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s101",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s101__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 120,
+  "max_pseudo_dice": 0.5666,
+  "first_nonzero_epoch": 3,
+  "last_nonzero_epoch": 122,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 123,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T02:06:28Z] START nnUNetTrainerTsallis_q07_200_s102 fold 0
+[2026-12-06T05:22:10Z] END nnUNetTrainerTsallis_q07_200_s102 fold 0  rc=0  11740s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s102",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s102__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T05:22:10Z] START nnUNetTrainerTsallis_q07_200_s103 fold 0
+[2026-12-06T08:38:45Z] END nnUNetTrainerTsallis_q07_200_s103 fold 0  rc=0  11792s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s103",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s103__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 90,
+  "max_pseudo_dice": 0.5256,
+  "first_nonzero_epoch": 4,
+  "last_nonzero_epoch": 93,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 94,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T08:38:45Z] START nnUNetTrainerTsallis_q07_200_s104 fold 0
+[2026-12-06T08:44:35Z] POSTHOC DRIVER ARMED; waiting for Phase 1 arm F (nnUNetTrainerTsallis_q03) to end
+[2026-12-06T08:44:35Z] Phase 1 chain complete; starting post hoc stage 1
+[2026-12-06T08:44:35Z] SKIP nnUNetTrainerTsallis_q07_200_s101 fold 0 (already complete)
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s101",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s101__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 120,
+  "max_pseudo_dice": 0.5666,
+  "first_nonzero_epoch": 3,
+  "last_nonzero_epoch": 122,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 123,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T08:44:35Z] SKIP nnUNetTrainerTsallis_q07_200_s102 fold 0 (already complete)
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s102",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s102__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T08:44:35Z] SKIP nnUNetTrainerTsallis_q07_200_s103 fold 0 (already complete)
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s103",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s103__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 90,
+  "max_pseudo_dice": 0.5256,
+  "first_nonzero_epoch": 4,
+  "last_nonzero_epoch": 93,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 94,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T08:44:35Z] START nnUNetTrainerTsallis_q07_200_s104 fold 0
+[2026-12-06T11:58:53Z] END nnUNetTrainerTsallis_q07_200_s104 fold 0  rc=0  11656s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s104",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s104__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T11:58:53Z] START nnUNetTrainerTsallis_q07_200_s105 fold 0
+[2026-12-06T15:13:52Z] END nnUNetTrainerTsallis_q07_200_s105 fold 0  rc=0  11697s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q07_200_s105",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q07_200_s105__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-06T15:13:52Z] STAGE 1 COMPLETE (q=0.7 seed repeats)
+[2026-12-06T15:13:52Z] START nnUNetTrainerTsallisBal_q07_200 fold 0
+[2026-12-06T18:30:52Z] END nnUNetTrainerTsallisBal_q07_200 fold 0  rc=0  11817s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallisBal_q07_200",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallisBal_q07_200__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 200,
+  "max_pseudo_dice": 0.7245,
+  "first_nonzero_epoch": 0,
+  "last_nonzero_epoch": 199,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.15473576752754425,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}
+ESCAPE=yes
+[2026-12-06T18:30:53Z] START nnUNetTrainerTsallisBal_q05_200 fold 0
+[2026-12-06T21:48:11Z] END nnUNetTrainerTsallisBal_q05_200 fold 0  rc=0  11836s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallisBal_q05_200",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallisBal_q05_200__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 170,
+  "max_pseudo_dice": 0.7204,
+  "first_nonzero_epoch": 30,
+  "last_nonzero_epoch": 199,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.12212718412310941,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}
+ESCAPE=yes
+[2026-12-06T21:48:11Z] START nnUNetTrainerTsallisBal_q03_200 fold 0
+[2026-12-07T01:06:36Z] END nnUNetTrainerTsallisBal_q03_200 fold 0  rc=0  11902s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallisBal_q03_200",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallisBal_q03_200__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 199,
+  "max_pseudo_dice": 0.7105,
+  "first_nonzero_epoch": 1,
+  "last_nonzero_epoch": 199,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.16141251794030195,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}
+ESCAPE=yes
+[2026-12-07T01:06:36Z] STAGE 2 COMPLETE (balanced rescue ladder)
+[2026-12-07T01:06:36Z] START nnUNetTrainerTsallis_q05_200_s201 fold 0
+[2026-12-07T04:20:51Z] END nnUNetTrainerTsallis_q05_200_s201 fold 0  rc=0  11653s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q05_200_s201",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q05_200_s201__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-07T04:20:51Z] START nnUNetTrainerTsallis_q05_200_s202 fold 0
+[2026-12-07T07:37:17Z] END nnUNetTrainerTsallis_q05_200_s202 fold 0  rc=0  11783s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q05_200_s202",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q05_200_s202__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 196,
+  "max_pseudo_dice": 0.6982,
+  "first_nonzero_epoch": 2,
+  "last_nonzero_epoch": 199,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": true,
+  "final_val_dice": 0.23837310212081167,
+  "n_val_pred": 34,
+  "final_positive": true,
+  "primary_defined": true,
+  "escaped": true
+}
+ESCAPE=yes
+[2026-12-07T07:37:17Z] START nnUNetTrainerTsallis_q05_200_s203 fold 0
+[2026-12-07T10:52:55Z] END nnUNetTrainerTsallis_q05_200_s203 fold 0  rc=0  11735s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q05_200_s203",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q05_200_s203__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 65,
+  "max_pseudo_dice": 0.4485,
+  "first_nonzero_epoch": 2,
+  "last_nonzero_epoch": 66,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 67,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-07T10:52:55Z] START nnUNetTrainerTsallis_q03_200_s301 fold 0
+[2026-12-07T14:07:22Z] END nnUNetTrainerTsallis_q03_200_s301 fold 0  rc=0  11664s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q03_200_s301",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q03_200_s301__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-07T14:07:22Z] START nnUNetTrainerTsallis_q03_200_s302 fold 0
+[2026-12-07T17:23:25Z] END nnUNetTrainerTsallis_q03_200_s302 fold 0  rc=0  11761s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q03_200_s302",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q03_200_s302__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 0,
+  "max_pseudo_dice": 0.0,
+  "first_nonzero_epoch": null,
+  "last_nonzero_epoch": null,
+  "collapsed_after_escape": false,
+  "collapse_epoch": null,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-07T17:23:25Z] START nnUNetTrainerTsallis_q03_200_s303 fold 0
+[2026-12-07T20:37:28Z] END nnUNetTrainerTsallis_q03_200_s303 fold 0  rc=0  11640s  validation=34/34
+{
+  "trainer": "nnUNetTrainerTsallis_q03_200_s303",
+  "fold": 0,
+  "dir": "/workspace/nnunet/res/Dataset501_BonnFCD/nnUNetTrainerTsallis_q03_200_s303__nnUNetPlans__3d_fullres/fold_0",
+  "tail": 20,
+  "n_epochs_logged": 200,
+  "n_nonzero_epochs": 3,
+  "max_pseudo_dice": 0.1221,
+  "first_nonzero_epoch": 0,
+  "last_nonzero_epoch": 2,
+  "collapsed_after_escape": true,
+  "collapse_epoch": 3,
+  "sustained": false,
+  "final_val_dice": 0.0,
+  "n_val_pred": 34,
+  "final_positive": false,
+  "primary_defined": true,
+  "escaped": false
+}
+ESCAPE=no
+[2026-12-07T20:37:28Z] STAGE 3 COMPLETE (confirmation tier q=0.5 and q=0.3)
+[2026-12-07T20:37:28Z] PROMOTION: nnUNetTrainerTsallisBal_q03 escaped at the lowest q; running one full 1000-epoch run
+[2026-12-07T20:37:28Z] START nnUNetTrainerTsallisBal_q03 fold 0
+[2026-12-08T12:53:49Z] END nnUNetTrainerTsallisBal_q03 fold 0  rc=0  58578s  validation=34/34
+[2026-12-08T12:53:49Z] PROMOTION COMPLETE: nnUNetTrainerTsallisBal_q03
+[2026-12-08T12:53:49Z] PHASE 2 START: baseline nnUNetTrainer folds 1-4 (fold 0 already trained)
+[2026-12-08T12:53:49Z] START nnUNetTrainer fold 1
+[2026-12-09T05:01:53Z] END nnUNetTrainer fold 1  rc=0  58082s  validation=34/34
+[2026-12-09T05:01:53Z] START nnUNetTrainer fold 2
+[2026-12-09T22:05:06Z] END nnUNetTrainer fold 2  rc=0  61390s  validation=34/34
+[2026-12-09T22:05:06Z] START nnUNetTrainer fold 3
+[2026-12-10T15:31:23Z] END nnUNetTrainer fold 3  rc=0  62775s  validation=34/34
+[2026-12-10T15:31:23Z] START nnUNetTrainer fold 4
+[2026-12-11T15:35:48Z] RECOVERY DRIVER START (container rebooted ~07:22Z; fold 4 died at epoch 902)
+[2026-12-11T15:35:51Z] RESUME nnUNetTrainer fold 4 from checkpoint_latest (epoch 900)
+[2026-12-11T17:12:04Z] END nnUNetTrainer fold 4  rc=0  5773s  validation=34/34
+[2026-12-11T17:12:04Z] PHASE 2 COMPLETE: baseline nnUNetTrainer folds 0-4 all trained
+[2026-12-11T17:12:04Z] handing off to run_tier1.sh

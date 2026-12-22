@@ -1,0 +1,31 @@
+run,loss,sampler,fold,epochs,seed,first_nonzero_epoch,last_nonzero_epoch,n_nonzero_epochs,max_epoch_validation_dice,nonzero_in_final_20_epochs,final_validation_dice_nnunet,sustained
+nnUNetTrainer,default (Dice + cross-entropy),standard,0,1000,not fixed,1,999,998,0.7343,True,0.4492,True
+nnUNetTrainerBal_200epochs_f0,default (Dice + cross-entropy),balanced,0,200,not fixed,1,199,199,0.746,True,0.2094,True
+nnUNetTrainerTsallisBal_q03_200_f0,Tsallis q=0.3,balanced,0,200,not fixed,1,199,199,0.7105,True,0.1614,True
+nnUNetTrainerTsallisBal_q03_f0,Tsallis q=0.3,balanced,0,1000,not fixed,0,999,1000,0.7615,True,0.3463,True
+nnUNetTrainerTsallisBal_q05_200_f0,Tsallis q=0.5,balanced,0,200,not fixed,30,199,170,0.7204,True,0.1221,True
+nnUNetTrainerTsallisBal_q07_200_f0,Tsallis q=0.7,balanced,0,200,not fixed,0,199,200,0.7245,True,0.1547,True
+nnUNetTrainerTsallis_q03,Tsallis q=0.3,standard,0,1000,not fixed,4,94,91,0.5302,False,0.0,False
+nnUNetTrainerTsallis_q03_200_f1,Tsallis q=0.3,standard,1,200,not fixed,62,64,3,0.4741,False,0.0,False
+nnUNetTrainerTsallis_q03_200_s301_f0,Tsallis q=0.3,standard,0,200,301,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q03_200_s302_f0,Tsallis q=0.3,standard,0,200,302,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q03_200_s303_f0,Tsallis q=0.3,standard,0,200,303,0,2,3,0.1221,False,0.0,False
+nnUNetTrainerTsallis_q05,Tsallis q=0.5,standard,0,1000,not fixed,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q05_200_f1,Tsallis q=0.5,standard,1,200,not fixed,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q05_200_s201_f0,Tsallis q=0.5,standard,0,200,201,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q05_200_s202_f0,Tsallis q=0.5,standard,0,200,202,2,199,196,0.6982,True,0.2384,True
+nnUNetTrainerTsallis_q05_200_s203_f0,Tsallis q=0.5,standard,0,200,203,2,66,65,0.4485,False,0.0,False
+nnUNetTrainerTsallis_q07,Tsallis q=0.7,standard,0,1000,not fixed,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q07_200_f1,Tsallis q=0.7,standard,1,200,not fixed,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q07_200_s101_f0,Tsallis q=0.7,standard,0,200,101,3,122,120,0.5666,False,0.0,False
+nnUNetTrainerTsallis_q07_200_s102_f0,Tsallis q=0.7,standard,0,200,102,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q07_200_s103_f0,Tsallis q=0.7,standard,0,200,103,4,93,90,0.5256,False,0.0,False
+nnUNetTrainerTsallis_q07_200_s104_f0,Tsallis q=0.7,standard,0,200,104,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q07_200_s105_f0,Tsallis q=0.7,standard,0,200,105,,,0,0.0,False,0.0,False
+nnUNetTrainerTsallis_q10,Tsallis q=1.0,standard,0,1000,not fixed,1,999,999,0.743,True,0.4756,True
+nnUNetTrainerTsallis_q15,Tsallis q=1.5,standard,0,1000,not fixed,5,999,993,0.7653,True,0.5112,True
+nnUNetTrainer_200epochs_f0,default (Dice + cross-entropy),standard,0,200,not fixed,2,199,198,0.7099,True,0.2509,True
+nnUNetTrainer_f1,default (Dice + cross-entropy),standard,1,1000,not fixed,2,999,998,0.7099,True,0.4719,True
+nnUNetTrainer_f2,default (Dice + cross-entropy),standard,2,1000,not fixed,1,999,999,0.485,True,0.2463,True
+nnUNetTrainer_f3,default (Dice + cross-entropy),standard,3,1000,not fixed,2,999,997,0.6876,True,0.3765,True
+nnUNetTrainer_f4,default (Dice + cross-entropy),standard,4,1000,not fixed,2,999,998,0.6954,True,0.2376,True
